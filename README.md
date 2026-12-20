@@ -1,6 +1,8 @@
 # VBPGE CHIP-8 Emulator
 
-A feature-rich CHIP-8 emulator built with `vbPixelGameEngine` in VB.NET, designed specifically for Windows systems. This project brings the classic CHIP-8 virtual machine to life with modern graphics and audio capabilities.
+A feature-rich CHIP-8 emulator built with `vbPixelGameEngine` in VB.NET, designed specifically for **Windows systems**, and is not compatible with other operating systems due to dependencies on Windows Multimedia API. This project brings the classic CHIP-8 virtual machine to life with modern graphics and audio capabilities.
+
+> **Update on December 20, 2026**: Removed the legacy `vbPixelGameEngine.dll` dependency and replaced it with the latest `vbPixelGameEngine` library (also introduced a new 8x8 font).
 
 ![Emulator Screenshot](screenshot.png)
 
@@ -51,7 +53,7 @@ There is a known limitation on cartridge loading. See the section [Quick Start â
 
 - **Windows 10** or later (64-bit)
 - [.NET SDK 10](https://dotnet.microsoft.com/en-us/download) or later
-- `vbPixelGameEngine.dll` (included in the project)
+- `vbPixelGameEngine` library, included in the project via NuGet package manager
 
 ## ðŸš€ Quick Start
 
@@ -67,8 +69,8 @@ cd VBPGE-Chip8-Emulator
 ### Running the Emulator
 
 1. Open the solution in Visual Studio 2022 or later
-2. Build the project (Ctrl+Shift+B)
-3. Run the emulator (F5)
+2. Restore NuGet dependencies if not already done
+3. Build the project (Ctrl+Shift+B) and run the emulator (F5)
 4. When prompted, enter the name of a CHIP-8 cartridge (without the `.ch8` extension)
 
 ### Loading Cartridges

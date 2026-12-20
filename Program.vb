@@ -82,7 +82,11 @@ Friend NotInheritable Class Program
     ''' <returns>True if initialization succeeds, False otherwise.</returns>
     Protected Overrides Function OnUserCreate() As Boolean
         SetPixelMode(Pixel.Mode.Mask)  ' Handle possible transparent color in sprites
-        Dim cartName = InputBox("Enter CHIP-8 cartridge name:", "VBPGE CHIP-8 Emulator")
+        Font = PgeFont.Cga()   ' Use a new 8x8 font with the IBM CGA characters
+
+        Dim cartName = InputBox(
+            "Enter name of CHIP-8 cartridge (without the .ch8 extension):", 
+            "VBPGE CHIP-8 Emulator")
         If String.IsNullOrWhiteSpace(cartName) Then
             MessageBox.Show("Cartridge name cannot be empty.", "Error",
                             MessageBoxButtons.OK, MessageBoxIcon.Error)

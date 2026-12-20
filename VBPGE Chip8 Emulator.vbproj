@@ -17,9 +17,10 @@
     <None Update="cartridges\*.ch8">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
-    <Reference Include="VbPixelGameEngine">
-      <HintPath>vbPixelGameEngine.dll</HintPath>
-    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="vbPixelGameEngine" Version="1.1.0" />
   </ItemGroup>
 
 </Project>
